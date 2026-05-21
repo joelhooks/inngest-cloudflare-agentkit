@@ -25,7 +25,7 @@
 		"@inngest/agent-kit": "^0.1.2",
 		"dotenv": "^16.4.7",
 		"hono": "^4.6.15",
-		"inngest": "^3.30.0",
+		"inngest": "^3.54.0",
 		"wangler": "^0.0.7",
 		"zod": "^3.24.1"
 	}
